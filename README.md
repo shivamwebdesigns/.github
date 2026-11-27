@@ -70,19 +70,6 @@ Every project engineered by ShivamWebDesigns adheres to strict performance thres
 
 ---
 
-## ✦ Verified Showcase Portfolio
-
-Explore selected flagship design case studies:
-
-| Flagship Project | Industry Domain | Architectural & Aesthetic Highlights |
-| :--- | :--- | :--- |
-| **[Nexus Analytics](https://shivamwebdesigns.devs.li/projects/nexus-analytics)** | Enterprise SaaS / FinTech | Real-time interactive dashboard, dark glassmorphism, responsive data tables, sub-second renders. |
-| **[Chrono Luxury](https://shivamwebdesigns.devs.li/projects/chrono-luxury)** | Haute Horlogerie / E-Commerce | Swiss luxury watch catalog, interactive 3D product previews, high-contrast monochrome editorial layout. |
-| **[Aura Audio](https://shivamwebdesigns.devs.li/projects/aura-audio)** | Spatial Acoustics / Hardware | Immersive flagship with fluid scroll-driven animations, technical audio specs, and zero layout shift. |
-| **[Revista Magazine](https://shivamwebdesigns.devs.li/projects/revista-magazine)** | Editorial Culture & Arts | High-contrast editorial publication platform with instant article navigation and typographic precision. |
-
----
-
 ## ✦ Signature 3D Digital Business Card
 
 Experience our interactive 3D business card featuring real-time perspective tilt, touch drag physics, device gyroscope integration, and vCard 3.0 direct address book download:
