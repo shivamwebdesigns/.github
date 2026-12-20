@@ -106,5 +106,5 @@ Ready to elevate your digital presence with a bespoke, high-performance website?
 ---
 
 <div align="center">
-  <sub>&copy; 2026 ShivamWebDesigns (SWD). Where Design Meets Digital Excellence. All rights reserved.</sub>
+  <sub>&copy; 2026 ShivamWebDesigns (SWD). Where Design Meets Digital Excellence. · Visuals audited with <a href="https://github.com/heydamir/unslop">unslop</a> by @heydamir (CC BY 4.0).</sub>
 </div>
