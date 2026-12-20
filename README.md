@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shivamwebdesigns.devs.li">
+  <a href="https://shivamwebdesigns.online">
     <img src="https://raw.githubusercontent.com/shivamwebdesigns/.github/main/profile/assets/banner.png" alt="ShivamWebDesigns Banner" width="100%">
   </a>
 </p>
@@ -9,9 +9,9 @@
 # ShivamWebDesigns
 ### Digital Experiences, Crafted with Precision
 
-[![Official Website](https://img.shields.io/badge/Website-shivamwebdesigns.devs.li-09090b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shivamwebdesigns.devs.li)
-[![Digital Business Card](https://img.shields.io/badge/Digital_Card-View_3D_Experience-09090b?style=for-the-badge&logo=vcard&logoColor=white)](https://shivamwebdesigns.devs.li/businesscard)
-[![Start a Project](https://img.shields.io/badge/Start_Project-Book_Sprint-09090b?style=for-the-badge&logo=target&logoColor=white)](https://shivamwebdesigns.devs.li/start-project)
+[![Official Website](https://img.shields.io/badge/Website-shivamwebdesigns.online-09090b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shivamwebdesigns.online)
+[![Digital Business Card](https://img.shields.io/badge/Digital_Card-View_3D_Experience-09090b?style=for-the-badge&logo=vcard&logoColor=white)](https://shivamwebdesigns.online/businesscard)
+[![Packages & Pricing](https://img.shields.io/badge/Packages-Starting_at_₹999-09090b?style=for-the-badge&logo=target&logoColor=white)](https://shivamwebdesigns.online/packages)
 [![WhatsApp Client Desk](https://img.shields.io/badge/WhatsApp-+91_78619_65480-09090b?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917861965480)
 [![LinkedIn Studio](https://img.shields.io/badge/LinkedIn-ShivamWebDesigns-09090b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/shivamwebdesigns/)
 [![Instagram Showcase](https://img.shields.io/badge/Instagram-@shivamwebdesigns-09090b?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shivamwebdesigns/)
@@ -19,7 +19,7 @@
 <br>
 
 <p align="center">
-  <b>Independent, service-based web design and engineering studio.</b><br>
+  <b>Independent web design and engineering studio.</b><br>
   We engineer ultra-fast, bespoke websites and modern digital experiences with a relentless commitment to typography, performance, and clean architecture.
 </p>
 
@@ -41,21 +41,21 @@ We design and engineer bespoke web flagships that look like high-end Swiss edito
 
 ---
 
-## ✦ Core Capabilities & Practices
+## ✦ Core Capabilities & Packages
 
 <p align="center">
-  <a href="https://shivamwebdesigns.devs.li/services">
-    <img src="https://raw.githubusercontent.com/shivamwebdesigns/.github/main/profile/assets/preview.png" alt="ShivamWebDesigns Services Bento Preview" width="100%">
+  <a href="https://shivamwebdesigns.online/packages">
+    <img src="https://raw.githubusercontent.com/shivamwebdesigns/.github/main/profile/assets/preview.png" alt="ShivamWebDesigns Capabilities & Studio Preview" width="100%">
   </a>
 </p>
 
 | Practice | Architectural Focus | Client Deliverables |
 | :--- | :--- | :--- |
-| **Bespoke Website Design** | Figma interactive prototypes, modular typographic grids, high-contrast monochrome aesthetics. | Art direction, responsive tokens, design systems, design sign-off prototypes. |
-| **Frontend Engineering** | Semantic HTML5, modern modular CSS, vanilla ES2022, Next.js 15, and TypeScript. | Clean source code, sub-second edge builds, zero console errors, 60fps micro-interactions. |
-| **Website Redesign & Modernization** | Transforming sluggish, dated legacy websites into lightning-fast modern flagships. | Speed audit, CMS migration, 100% SEO preservation with 301 redirect mapping. |
-| **UI/UX Architecture & Conversion** | Frictionless information architecture, accessible focus states, 44px+ touch targets. | Conversion funnels, custom multi-step lead intake configurators, WCAG 2.1 AA compliance. |
-| **3D & Spatial Experiences** | Lightweight 3D physics-based previews without bulky 50MB game engines. | Interactive 3D digital cards (gyroscope/drag), CSS matrix transforms, canvas visualizers. |
+| **Bespoke Website Design** | Interactive prototypes, modular typographic grids, high-contrast monochrome aesthetics. | Art direction, responsive tokens, design systems, bespoke interfaces. |
+| **Frontend Engineering** | Semantic HTML5, modern modular CSS, Next.js 15, React 19, and TypeScript. | Clean source code, sub-second edge builds, zero console errors, smooth micro-interactions. |
+| **UI/UX Architecture & SEO/AEO/GEO** | Frictionless conversion architecture, WCAG accessibility, JSON-LD knowledge graphs, and `llms.txt` AI discovery. | Conversion funnels, custom configurators, semantic markup, search/AI readiness. |
+| **3D & Spatial Experiences** | Lightweight 3D physics-based previews without heavy runtime bloat. | Interactive 3D digital cards (gyroscope/drag), CSS matrix transforms, WebGL chess scenes. |
+| **ShivamWebDesigns AI** | Built-in work-only chat & voice studio assistant trained on live packages, add-ons, and projects. | Instant package scope comparison, voice input/output, and guided kickoff links. |
 
 ---
 
@@ -63,10 +63,10 @@ We design and engineer bespoke web flagships that look like high-end Swiss edito
 
 Every project engineered by ShivamWebDesigns adheres to strict performance thresholds:
 
-- **100/100 Core Web Vitals:** Largest Contentful Paint (LCP) under 1.2s, Cumulative Layout Shift (CLS) = 0, and First Input Delay / INP < 50ms.
-- **Zero Framework Bloat:** No unwanted third-party dependencies, trackers, or fragile plugin stacks.
-- **Edge Deployment:** Global CDN distribution via Vercel, Cloudflare, and Netlify with automatic SSL certificate renewal.
-- **Multi-Device Responsive Precision:** Verified pixel-by-pixel across iPhone (Safari), Android (Chrome), iPad, standard laptops, and 4K ultra-wide desktop displays.
+- **Core Web Vitals Focus:** Fast Largest Contentful Paint (< 1.2s), zero Cumulative Layout Shift, and responsive interaction responsiveness.
+- **Zero Framework Bloat:** Clean TypeScript and modern React/Next.js architecture with no fragile plugin stacks.
+- **Edge Deployment:** Global CDN distribution via Vercel with automatic SSL, canonical redirects, and clean metadata.
+- **Multi-Device Responsive Precision:** Verified across iPhone (Safari), Android (Chrome), iPad, laptops, and desktop displays.
 
 ---
 
@@ -75,11 +75,11 @@ Every project engineered by ShivamWebDesigns adheres to strict performance thres
 Experience our interactive 3D business card featuring real-time perspective tilt, touch drag physics, device gyroscope integration, and vCard 3.0 direct address book download:
 
 <p align="center">
-  <a href="https://shivamwebdesigns.devs.li/businesscard">
+  <a href="https://shivamwebdesigns.online/businesscard">
     <img src="https://raw.githubusercontent.com/shivamwebdesigns/.github/main/profile/assets/qr-code.png" alt="Scan to explore interactive 3D business card" width="150">
   </a>
   <br>
-  <sub>Scan with your mobile camera or tap <a href="https://shivamwebdesigns.devs.li/businesscard"><b>here to experience the 3D card</b></a></sub>
+  <sub>Scan with your mobile camera or tap <a href="https://shivamwebdesigns.online/businesscard"><b>here to experience the 3D card</b></a></sub>
 </p>
 
 ---
@@ -87,8 +87,8 @@ Experience our interactive 3D business card featuring real-time perspective tilt
 ## ✦ Agency Operating Principles
 
 1. **100% Intellectual Property Ownership:** Upon final project settlement, you receive complete, unencumbered ownership of all custom design assets and source code.
-2. **Transparent Milestone Commitments:** Standard 50% deposit before kickoff and 50% upon final staging sign-off prior to production DNS cutover.
-3. **30-Day Launch Warranty:** Every production deployment includes a complimentary 30-day technical warranty covering code defects and responsive refinements.
+2. **Transparent Fixed Sprints:** Fixed transparent pricing starting at ₹999 (`Starter ₹999`, `Growth ₹1,999`, `Pro ₹2,999`) with clear milestones and zero hidden fees.
+3. **Post-Launch Support & Revisions:** Every package includes 3 free revision rounds and 7–30 days of post-launch support.
 
 ---
 
@@ -96,11 +96,12 @@ Experience our interactive 3D business card featuring real-time perspective tilt
 
 Ready to elevate your digital presence with a bespoke, high-performance website?
 
-- **Official Studio Website:** [https://shivamwebdesigns.devs.li](https://shivamwebdesigns.devs.li)
-- **Interactive Project Inquiry:** [https://shivamwebdesigns.devs.li/start-project](https://shivamwebdesigns.devs.li/start-project)
+- **Official Studio Website:** [https://shivamwebdesigns.online](https://shivamwebdesigns.online)
+- **Website Packages:** [https://shivamwebdesigns.online/packages](https://shivamwebdesigns.online/packages)
+- **Interactive Project Inquiry:** [https://shivamwebdesigns.online/start-project](https://shivamwebdesigns.online/start-project)
 - **Direct Email:** [shivamwebdesigns23@gmail.com](mailto:shivamwebdesigns23@gmail.com)
 - **WhatsApp Client Desk:** [+91 78619 65480](https://wa.me/917861965480)
-- **Lead Developer & Creative Director:** [Shivam Purohit (@PurohitBhagyesh)](https://github.com/PurohitBhagyesh)
+- **Founder & Creative Director:** [Shivam Purohit (@PurohitBhagyesh)](https://github.com/PurohitBhagyesh) · [LinkedIn](https://www.linkedin.com/in/purohitbhgyesh?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
 ---
 
